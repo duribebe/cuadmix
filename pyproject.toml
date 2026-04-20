@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cuadmix"
+version = "0.1.0a0"
+description = "GPU-accelerated classical ADMIXTURE (block relaxation + quasi-Newton) via PyTorch/cuBLAS"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "GenoBank.io" }]
+license = { text = "MIT" }
+dependencies = [
+    "torch>=2.2.0",
+    "numpy>=1.26",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0", "pytest-cov"]
+dev  = ["black", "ruff", "mypy"]
+
+[project.scripts]
+cuadmix = "cuadmix.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

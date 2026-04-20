@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+
+# Output files from runs
+*.Q
+*.P
+*.missnp
+*.log
+*.nosex
+
+# PLINK datasets (never commit real genomic data)
+*.bed
+*.bim
+*.fam
+*.pop
+*.ped
+*.map
+*.vcf
+*.vcf.gz
+
+# Local benchmark working dirs
+cuadmix-clean/
+work_dir/
